@@ -2,7 +2,7 @@ import { useState } from "react";
 
 import Navbar from "./Navbar";
 import Sidebar from "./Sidebar";
-import MobileSidebar from "./MobileSidebar";
+//import MobileSidebar from "./MobileSidebar";
 
 type DashboardLayoutProps = {
   children: React.ReactNode;
@@ -13,19 +13,19 @@ function DashboardLayout({ children }: DashboardLayoutProps) {
   const [collapsed, setCollapsed] = useState(false);
 
   // Mobile Sidebar
-  const [mobileOpen, setMobileOpen] = useState(false);
+  //const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     <div className="min-h-screen bg-gray-100">
 
       {/* Navbar */}
-      <Navbar onMenuClick={() => setMobileOpen(true)} />
+       <Navbar/>
 
       {/* Mobile Sidebar */}
-      <MobileSidebar
-        open={mobileOpen}
-        onClose={() => setMobileOpen(false)}
-      />
+      {/* <MobileSidebar 
+      open={mobileOpen} 
+        onClose={() => setMobileOpen(false)} 
+      {/* /> */}
 
       {/* Desktop Sidebar */}
       <Sidebar
